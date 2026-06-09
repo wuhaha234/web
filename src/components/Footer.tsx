@@ -29,7 +29,7 @@ const Footer: React.FC = () => {
           <div className="footer-section">
             <h4 className="footer-title">Contact</h4>
             <ul className="footer-links">
-              <li><a href="mailto:wzh970718@gmail.com">wzh970718@gmail.com</a></li>
+              <li><a href="mailto:wzh970718@gmail.com">support@iexs.com</a></li>
             </ul>
           </div>
         </div>
